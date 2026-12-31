@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Aesthetic Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:3b82f6&height=210&section=header&text=Rizqi%20Maulana%20Abdul%20Aziz&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Electrical%20Enggineering%20IoT%20%7C%20Embeded%20System&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:3b82f6&height=210&section=header&text=Rizqi%20Maulana%20Abdul%20Aziz&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Electrical%20Engineering%20IoT%20%7C%20Embedded%20Systems&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Header Banner" />
 
 
 <!-- Dynamic Typing Subtitle -->
