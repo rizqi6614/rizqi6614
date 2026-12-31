@@ -1,7 +1,8 @@
 <div align="center">
 
 <!-- Aesthetic Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1a1b26,100:3b82f6&amp;height=210&amp;section=header&amp;text=Rizqi%20Maulana%20Abdul%20Aziz&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Electrical%20Engineering%20%7C%20IoT%2C%20Embedded%20Systems%20%26%20AI&amp;descAlignY=58&amp;descSize=16&amp;animation=fadeIn" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:3b82f6&height=210&section=header&text=Rizqi%20Maulana%20Abdul%20Aziz&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Electrical%20Enggineering%20IoT%20%7C%20Embeded%20System&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Header Banner" />
+
 
 <!-- Dynamic Typing Subtitle -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1000&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Building+IoT+%26+Embedded+Systems+(Arduino+%26+RPi);Developing+AI%2C+Computer+Vision+%26+Web+Dashboards;Designing+Schematics+(KiCAD)+%26+3D+Enclosures+(Blender);Founder+%26+Instructor+at+Rizqi+Elektronik+Academy" alt="Typing SVG" />
