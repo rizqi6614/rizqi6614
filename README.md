@@ -92,9 +92,9 @@ Mahasiswa Teknik Elektro (S1) di **Universitas Islam Nusantara (UNINUS)** sekali
 
 <!-- Pac-Man Contribution Animation (Auto Light/Dark Mode) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizqi6614/rizqi6614/output/github-contribution-grid-pacman-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizqi6614/rizqi6614/output/github-contribution-grid-pacman.svg" />
-  <img alt="github contribution grid pacman animation" src="https://raw.githubusercontent.com/rizqi6614/rizqi6614/output/github-contribution-grid-pacman-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizqi6614/rizqi6614/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizqi6614/rizqi6614/output/pacman-contribution-graph.svg" />
+  <img alt="github contribution grid pacman animation" src="https://raw.githubusercontent.com/rizqi6614/rizqi6614/output/pacman-contribution-graph-dark.svg" width="100%" />
 </picture>
 
 <br/><br/>
