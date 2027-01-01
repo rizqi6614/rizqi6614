@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-Mahasiswa Teknik Elektro (S1) di **Universitas Islam Nusantara (UNINUS)** sekaligus pendiri &amp; instruktur **Rizqi Elektronik Academy** — menjembatani mikrokontroler, sensor, dan *hardware prototyping* dengan *cloud telemetry*, *dashboard* web, serta AI terapan.
+Mahasiswa Teknik Elektro (S1) di **Universitas Islam Nusantara (UNINUS)** sekaligus pendiri &amp; instruktur **Rizqi Elektronik** — menjembatani mikrokontroler, sensor, dan *hardware prototyping* dengan *cloud telemetry*, *dashboard* web, serta AI terapan.
 
 </div>
 
